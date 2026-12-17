@@ -1,4 +1,26 @@
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/novel-realm/Novel-Realm/main/apps/mobile/app/src/main/ic_launcher-playstore.png" alt="Novel Realm logo" width="96"/>
+
 # Novel Realm extensions
+
+### The sites the Novel Realm app reads
+
+[![Check](https://img.shields.io/github/actions/workflow/status/novel-realm/extensions/check.yml?branch=main&label=Check&labelColor=27303D)](https://github.com/novel-realm/extensions/actions/workflows/check.yml) [![App](https://img.shields.io/github/v/release/novel-realm/Novel-Realm?label=App&labelColor=27303D&color=36599F)](https://github.com/novel-realm/Novel-Realm/releases/latest)
+
+</div>
+
+## Sources
+
+| | Source | Languages |
+|---|---|---|
+| <img src="icons/archiveofourown.png" alt="" width="32"/> | [Archive of Our Own](https://archiveofourown.org) | English, French |
+| <img src="icons/chikari.png" alt="" width="32"/> | [Chikari](https://chikari.moe) | English |
+| <img src="icons/novelbin.png" alt="" width="32"/> | [NovelBin](https://novelbin.com) | English |
+| <img src="icons/royalroad.png" alt="" width="32"/> | [Royal Road](https://www.royalroad.com) | English |
+| <img src="icons/wattpad.png" alt="" width="32"/> | [Wattpad](https://www.wattpad.com) | English, French |
+
+## About
 
 The extensions of [Novel Realm](https://github.com/novel-realm/Novel-Realm): the files that tell the engine of the Android app how to read each novel site. The app downloads them silently from the raw files of the `main` branch of this repository, starting with `index.json`, and keeps the copy bundled in its APK as the fallback; the API reads the same index. A change merged here reaches every phone at its next refresh of the index, without a release of the app.
 
