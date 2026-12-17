@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 9,
+  "revision": 10,
   "minAppEngine": 1,
   "userAgentChromeFloor": 149,
   "themes": [
@@ -103,6 +103,20 @@
       "icon": {
         "path": "icons/archiveofourown.png",
         "sha256": "e1f5d5c6535fc0cc5a227026f55db7729b02e95eb513af745e89f0a24ffb3be7"
+      }
+    },
+    {
+      "key": "novelfrance",
+      "path": "sites/fr/novelfrance.json",
+      "revision": 1,
+      "minAppEngine": 2,
+      "sha256": "5d090818485d02dd5c72fce42e712a8948e88f6d9f21ca4e40ed4f501ed5cc0c",
+      "name": "NovelFrance",
+      "language": "fr",
+      "kotlin": "NovelFrance",
+      "icon": {
+        "path": "icons/novelfrance.png",
+        "sha256": "a6b504a1438ec42b16bcbf63d1cfd1e08b961d151ec7379063ae89b75383e1b8"
       }
     },
     {
