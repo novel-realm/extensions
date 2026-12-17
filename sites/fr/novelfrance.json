@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "minAppEngine": 2,
+  "key": "novelfrance",
+  "name": "NovelFrance",
+  "language": "fr",
+  "baseUrl": "https://novelfrance.fr",
+  "kotlin": "NovelFrance",
+  "icon": "icons/novelfrance.png",
+  "contentRating": "mixed",
+  "contentKind": "novel",
+  "notes": "The NovelFrance class reads the JSON API at /api/search, /api/novels and /api/chapters. A chapter carries its text in the paragraphs array, in reading order. Both novels and chapters use their slugs in links."
+}

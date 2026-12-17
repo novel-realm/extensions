@@ -17,6 +17,7 @@
 | <img src="icons/archiveofourown.png" alt="" width="32"/> | [Archive of Our Own](https://archiveofourown.org) | English, French |
 | <img src="icons/chikari.png" alt="" width="32"/> | [Chikari](https://chikari.moe) | English |
 | <img src="icons/novelbin.png" alt="" width="32"/> | [NovelBin](https://novelbin.com) | English |
+| <img src="icons/novelfrance.png" alt="" width="32"/> | [NovelFrance](https://novelfrance.fr) | French |
 | <img src="icons/royalroad.png" alt="" width="32"/> | [Royal Road](https://www.royalroad.com) | English |
 | <img src="icons/wattpad.png" alt="" width="32"/> | [Wattpad](https://www.wattpad.com) | English, French |
 
@@ -59,6 +60,7 @@ A site file names its logo in `icon`, such as `"icon": "icons/royalroad.png"`, a
 |---|---|---|---|
 | `icons/chikari.png` | `chikari` | https://chikari.moe/icon-192.png | Mark of Chikari |
 | `icons/novelbin.png` | `novelbin` | https://novelbin.com/apple-touch-icon.png, 180 pixels brought to 192 | Mark of NovelBin |
+| `icons/novelfrance.png` | `novelfrance` | https://novelfrance.fr/icons/icon-192x192.png | Mark of NovelFrance |
 | `icons/royalroad.png` | `royalroad` | https://www.royalroad.com/icons/android-chrome-192x192.png | Mark of Royal Road |
 | `icons/archiveofourown.png` | `archiveofourown`, `archiveofourown-fr` | [File:Logo Archive of Our Own.svg](https://commons.wikimedia.org/wiki/File:Logo_Archive_of_Our_Own.svg), the red figure mark, centred on a square | GPL on Commons, by Archive of Our Own; a mark of the Organization for Transformative Works |
 | `icons/wattpad.png` | `wattpad`, `wattpad-fr` | [File:Wattpad Logomark Orange (RGB HR).png](https://commons.wikimedia.org/wiki/File:Wattpad_Logomark_Orange_%28RGB_HR%29.png), the "W" mark, centred on a square | Public domain on Commons, as a simple mark; a trademark of Wattpad |
