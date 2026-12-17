@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/novel-realm/Novel-Realm/main/apps/mobile/app/src/main/ic_launcher-playstore.png" alt="Novel Realm logo" width="96"/>
+<img src="https://raw.githubusercontent.com/novel-realm/.github/main/profile/logo.png" alt="Novel Realm logo" width="96"/>
 
 # Novel Realm extensions
 
