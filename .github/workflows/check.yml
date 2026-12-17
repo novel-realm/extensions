@@ -1,0 +1,29 @@
+# Checks every theme and site file against its schema, and that index.json is what build-index.mjs writes from them:
+# the app downloads main as it is, so nothing reaches main unchecked.
+name: Check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions: {}
+
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  index:
+    name: Schemas and index
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      # build-index.mjs needs Node alone, which the runner carries.
+      - run: node --version && node build-index.mjs --check

@@ -1,6 +1,8 @@
-# Extensions
+# Novel Realm extensions
 
-This folder holds the extensions of Novel Realm: the files that tell the engine of the Android app how to read each novel site. The app downloads them silently from the raw files of the `main` branch, starting with `index.json`, and keeps the copy bundled in its APK as the fallback. Nothing outside this folder depends on its paths, so it can move to a repository of its own: the app finds it through one build setting, `EXTENSIONS_INDEX_URL`.
+The extensions of [Novel Realm](https://github.com/novel-realm/Novel-Realm): the files that tell the engine of the Android app how to read each novel site. The app downloads them silently from the raw files of the `main` branch of this repository, starting with `index.json`, and keeps the copy bundled in its APK as the fallback; the API reads the same index. A change merged here reaches every phone at its next refresh of the index, without a release of the app.
+
+The app repository pins this one as the submodule `extensions/`: its APK bundles the pinned files, and its test `ExtensionsFolderGateTest` decodes each of them with the engine of the app. A site file that needs Kotlin the app does not have yet raises its `minAppEngine`, and ships once a release of the app brings that engine.
 
 ## Layout
 
@@ -22,7 +24,7 @@ Every file carries three integers. `schema` is the shape of the file, and an app
 2. Run `node build-index.mjs` in this folder, which refuses a file its schema refuses, such as an unknown key or a zone java.time does not know, and a file whose bytes changed while its revision did not.
 3. Commit the file with `index.json`.
 
-`node build-index.mjs --check` fails, writing nothing, when `index.json` is not what the script would write. The unit test `ExtensionsFolderGateTest` of the app decodes every file of this folder and checks the sha256 and the revisions of the index.
+`node build-index.mjs --check` fails, writing nothing, when `index.json` is not what the script would write. The CI of this repository runs `node build-index.mjs --check` on every push and pull request. In the app repository, the unit test `ExtensionsFolderGateTest` decodes every file of the pinned copy and checks the sha256 and the revisions of the index.
 
 > [!NOTE]
 > A site file holds only what differs from its theme. Its `overrides` merge onto the theme `defaults` key by key, and its `vocabulary` and `filters` onto those of the theme; a list is replaced, extended with `{"add": [...]}` or replaced with `{"set": [...]}`, and a key set to `null` takes the value back to the default of the engine.
@@ -49,4 +51,4 @@ A site file names its logo in `icon`, such as `"icon": "icons/royalroad.png"`, a
 | `themes/madara.json` | `madara`, ported from keiyoushi's Madara | The WordPress sites of the Madara theme and its WP Manga plugin, their works of text |
 | `themes/lightnovelwp.json` | `lightnovelwp`, from the facts of LNReader's lightnovelwp template | The WordPress sites of the lightnovelwp theme, with their `/series/` page |
 
-A theme file gives its engine in `engine.kind`, one of the closed list of the app, and the defaults, vocabulary and filters of its sites. A site that needs code beside its theme names a class of the app in `kotlin`, a subclass of the engine of its theme. [Extensions](../docs/features/extensions.md#themes-and-site-files) explains each setting, the named behaviours a file chooses from, and how to add a site.
+A theme file gives its engine in `engine.kind`, one of the closed list of the app, and the defaults, vocabulary and filters of its sites. A site that needs code beside its theme names a class of the app in `kotlin`, a subclass of the engine of its theme. [Extensions](https://github.com/novel-realm/Novel-Realm/blob/main/docs/features/extensions.md#themes-and-site-files) explains each setting, the named behaviours a file chooses from, and how to add a site.

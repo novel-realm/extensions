@@ -1,0 +1,5 @@
+# index.json holds the sha256 of each file's bytes, and the app checks the files it downloads against it: the files keep
+# LF endings whatever the platform that commits them. The index is written by build-index.mjs.
+* text eol=lf
+index.json linguist-generated
+icons/** binary
