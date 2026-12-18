@@ -6,7 +6,7 @@
 
 ### The sites the Novel Realm app reads
 
-[![Check](https://img.shields.io/github/actions/workflow/status/novel-realm/extensions/check.yml?branch=main&label=Check&labelColor=27303D)](https://github.com/novel-realm/extensions/actions/workflows/check.yml) [![App](https://img.shields.io/github/v/release/novel-realm/Novel-Realm?label=App&labelColor=27303D&color=36599F)](https://github.com/novel-realm/Novel-Realm/releases/latest)
+[![Check](https://img.shields.io/github/actions/workflow/status/novel-realm/extensions/check.yml?branch=main&label=Check&labelColor=27303D)](https://github.com/novel-realm/extensions/actions/workflows/check.yml) [![App](https://img.shields.io/github/v/release/novel-realm/Novel-Realm?label=App&labelColor=27303D&color=36599F)](https://github.com/novel-realm/Novel-Realm/releases/latest) [![Discord](https://img.shields.io/discord/1583427588368634014?label=Discord&labelColor=27303D&color=5865F2&logo=discord&logoColor=white)](https://discord.gg/dSVEQmu8nW)
 
 </div>
 
@@ -20,6 +20,8 @@
 | <img src="icons/novelfrance.png" alt="" width="32"/> | [NovelFrance](https://novelfrance.fr) | French |
 | <img src="icons/royalroad.png" alt="" width="32"/> | [Royal Road](https://www.royalroad.com) | English |
 | <img src="icons/wattpad.png" alt="" width="32"/> | [Wattpad](https://www.wattpad.com) | English, French |
+
+Missing a site, or one that stopped working? Ask in the source requests of the [Novel Realm Discord](https://discord.gg/dSVEQmu8nW).
 
 ## About
 
