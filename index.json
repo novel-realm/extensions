@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 10,
+  "revision": 11,
   "minAppEngine": 1,
   "userAgentChromeFloor": 149,
   "themes": [
@@ -37,9 +37,9 @@
     {
       "key": "chikari",
       "path": "sites/en/chikari.json",
-      "revision": 4,
+      "revision": 5,
       "minAppEngine": 1,
-      "sha256": "7f3c75072d70e40f147684c781f632e47d2a052bc0b98a647de7a0c62603a9f4",
+      "sha256": "33f45c72d3f49320393b16df2c4e7cce9ace72c7fc84232ec1631dc06f1be5b1",
       "name": "Chikari",
       "language": "en",
       "kotlin": "Chikari",
