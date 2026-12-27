@@ -1,11 +1,12 @@
 {
   "schema": 1,
-  "revision": 4,
+  "revision": 5,
   "minAppEngine": 1,
   "key": "chikari",
   "name": "Chikari",
   "language": "en",
   "baseUrl": "https://chikari.moe",
+  "coverHosts": ["https://cdn.irakich.st"],
   "kotlin": "Chikari",
   "icon": "icons/chikari.png",
   "contentRating": "safe",
