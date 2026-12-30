@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 11,
+  "revision": 12,
   "minAppEngine": 1,
   "userAgentChromeFloor": 149,
   "themes": [
@@ -132,6 +132,20 @@
       "icon": {
         "path": "icons/wattpad.png",
         "sha256": "469de2a52d96e3f5d59d71db0934484e1670e9bb846c58b41bbfb107993551d8"
+      }
+    },
+    {
+      "key": "bacalightnovel",
+      "path": "sites/id/bacalightnovel.json",
+      "revision": 1,
+      "minAppEngine": 1,
+      "sha256": "74f9ef15a96c8d0960160e1726736f92b7742d53312756ed70831d3bea077efc",
+      "name": "Baca Light Novel",
+      "language": "id",
+      "theme": "lightnovelwp",
+      "icon": {
+        "path": "icons/bacalightnovel.png",
+        "sha256": "bd6f76a2ebc3d7fad282146e5dc6e00750b229bc7d634d9410ce69369ba4e129"
       }
     }
   ]
