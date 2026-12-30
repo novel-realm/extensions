@@ -15,6 +15,7 @@
 | | Source | Languages |
 |---|---|---|
 | <img src="icons/archiveofourown.png" alt="" width="32"/> | [Archive of Our Own](https://archiveofourown.org) | English, French |
+| <img src="icons/bacalightnovel.png" alt="" width="32"/> | [Baca Light Novel](https://bacalightnovel.co) | Indonesian |
 | <img src="icons/chikari.png" alt="" width="32"/> | [Chikari](https://chikari.moe) | English |
 | <img src="icons/novelbin.png" alt="" width="32"/> | [NovelBin](https://novelbin.com) | English |
 | <img src="icons/novelfrance.png" alt="" width="32"/> | [NovelFrance](https://novelfrance.fr) | French |
@@ -60,6 +61,7 @@ A site file names its logo in `icon`, such as `"icon": "icons/royalroad.png"`, a
 
 | Logo | Sites | Source | Licence |
 |---|---|---|---|
+| `icons/bacalightnovel.png` | `bacalightnovel` | https://bacalightnovel.co/wp-content/uploads/2022/09/cropped-fav-192x192.png | Mark of Baca Light Novel |
 | `icons/chikari.png` | `chikari` | https://chikari.moe/icon-192.png | Mark of Chikari |
 | `icons/novelbin.png` | `novelbin` | https://novelbin.com/apple-touch-icon.png, 180 pixels brought to 192 | Mark of NovelBin |
 | `icons/novelfrance.png` | `novelfrance` | https://novelfrance.fr/icons/icon-192x192.png | Mark of NovelFrance |

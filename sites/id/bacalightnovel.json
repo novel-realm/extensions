@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "minAppEngine": 1,
+  "key": "bacalightnovel",
+  "name": "Baca Light Novel",
+  "language": "id",
+  "baseUrl": "https://bacalightnovel.co",
+  "theme": "lightnovelwp",
+  "icon": "icons/bacalightnovel.png",
+  "contentRating": "mixed",
+  "contentKind": "novel",
+  "overrides": {
+    "details": {
+      "seriesBlock": "div.postbody.seriestwo",
+      "seriesLink": ".nvsc a[href]",
+      "genres": ".sertogenre a, .sertags a[href~=/tag/(action|fantasy|harem|martial-arts|mystery|slice-of-life)/$]",
+      "info": ".serl:not(:matches(^Author,? ?N/A$))",
+      "thumbnailTransforms": [
+        { "replaceRegex": " ", "with": "%20" },
+        { "replaceRegex": "\\[", "with": "%5B" },
+        { "replaceRegex": "\\]", "with": "%5D" }
+      ]
+    },
+    "chapters": {
+      "date": {
+        "locale": "id"
+      }
+    },
+    "content": {
+      "cleanup": {
+        "promotionalPatterns": {
+          "add": [
+            "(?i)^[\\s—–-]*(baca novel lain di )?bacalightnovel[\\s—–-]*$",
+            "(?i)Jika (Anda|Kamu) menemukan kesalahan \\(tautan rusak, konten non-standar, dll[ .]*\\), harap beri tahu kami\\s+(sehingga|agar) kami dapat memperbaikinya (sesegera|secepat) mungkin\\.?",
+            "(?i)^(\\s*Bab\\s*(Sebelumnya|Berikutnya|Selanjutnya))+\\s*$",
+            "(?i)^\\s*baca dari n_o_b_l_e_m_t_l_\\._c_o_m_\\s*$",
+            " ~ www\\.mtlnovel\\.com ~",
+            "^\\s*Iklan\\s*$"
+          ]
+        }
+      }
+    },
+    "network": {
+      "rateLimit": [
+        { "permits": 2, "hostOnly": true, "exceptPathPrefix": ["/wp-content/uploads/"] }
+      ]
+    }
+  }
+}
